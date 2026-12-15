@@ -1,0 +1,11 @@
+node_modules/
+android/app/build/
+android/build/
+android/.gradle/
+ios/App/Pods/
+ios/App/build/
+*.keystore
+*.jks
+.DS_Store
+google-services.json
+GoogleService-Info.plist

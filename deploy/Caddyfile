@@ -1,0 +1,9 @@
+# Replace example.com with your own domain (both lines). Caddy gets and renews the HTTPS certificate by itself.
+www.example.com {
+	redir https://example.com{uri} permanent
+}
+
+example.com {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000
+}

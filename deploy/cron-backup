@@ -1,0 +1,2 @@
+# Daily backup at 03:30 server time, as the website's user. Copy to /etc/cron.d/sudoku-backup
+30 3 * * * sudoku cd /opt/sudoku-store && /usr/bin/node --disable-warning=ExperimentalWarning deploy/backup.js >> backups/backup.log 2>&1

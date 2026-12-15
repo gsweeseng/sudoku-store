@@ -1,0 +1,22 @@
+[Unit]
+Description=SUDOKU Wellness Store
+After=network.target
+
+[Service]
+Type=simple
+User=sudoku
+Group=sudoku
+WorkingDirectory=/opt/sudoku-store
+# settings are read from /opt/sudoku-store/.env by the app itself
+ExecStart=/usr/bin/node --disable-warning=ExperimentalWarning server.js
+Restart=always
+RestartSec=3
+# keep the website in its own small box
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/sudoku-store/data
+
+[Install]
+WantedBy=multi-user.target

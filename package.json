@@ -1,0 +1,9 @@
+{
+  "name": "sudoku-wellness-store",
+  "version": "1.0.0",
+  "description": "SUDOKU Wellness Store: website, orders and customer database (SQLite)",
+  "private": true,
+  "main": "server.js",
+  "scripts": { "start": "node --disable-warning=ExperimentalWarning server.js" },
+  "engines": { "node": ">=22.13" }
+}
